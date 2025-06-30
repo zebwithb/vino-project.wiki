@@ -1,6 +1,4 @@
 # Table of Contents
-- [Supabase Project Setup](#supabase-project-setup)
-- [Table of Contents](#table-of-contents)
 - [Introduction](#introduction)
 - [Supabase Project Setup](#supabase-project-setup-1)
 - [Conclusion](#conclusion)
