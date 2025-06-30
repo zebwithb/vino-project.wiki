@@ -8,7 +8,7 @@
 
 # Introduction
 
-This document outlines the steps to set up a Supabase project for file uploads and processing. Follow these instructions to ensure your project is ready for document management.
+This page outlines the steps to set up a Supabase project for file uploads and processing. Follow these instructions to ensure your project is ready for document management.
 
 Supabase is used for persistent storage of documents and metadata and their retrieval.
 
