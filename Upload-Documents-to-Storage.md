@@ -1,6 +1,3 @@
-Upload Documents to Storage
-===
-
 # Table of Contents
 - [Upload Documents to Storage](#upload-documents-to-storage)
 - [Table of Contents](#table-of-contents)
