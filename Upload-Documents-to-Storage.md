@@ -16,7 +16,7 @@
 
 # Introduction
 
-This document provides a guide for adding new documents to the Knowledge Bank of VINO AI. The process has changed with the new file structure and processing pipeline. Follow these instructions to ensure documents are correctly uploaded to both the RAG (ChromaDB) and SQL (Supabase) backends.
+This page provides a guide for adding new documents to the Knowledge Bank of VINO AI. The process has changed with the new file structure and processing pipeline. Follow these instructions to ensure documents are correctly uploaded to both the RAG (ChromaDB) and SQL (Supabase) backends.
 
 **Note:** User documents uploaded through the application are processed and stored in both ChromaDB and Supabase automatically. PDF documents are chunked using a simplified process.
 
