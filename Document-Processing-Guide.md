@@ -1,6 +1,4 @@
 # Table of Contents
-- [Upload Documents to Storage](#upload-documents-to-storage)
-- [Table of Contents](#table-of-contents)
 - [Introduction](#introduction)
 - [Document Requirements](#document-requirements)
   - [Document Structure](#document-structure)
@@ -76,7 +74,7 @@ Before processing any document, verify:
 
 # Document Processing Steps
 
-Before you start, make sure your Supabase project is set up. You can find the setup instructions in the [Supabase Setup Guide](supabase-setup.md).
+Before you start, make sure your Supabase project is set up. You can find the setup instructions in the [Supabase Setup Guide](https://github.com/zebwithb/vino-project/wiki/Supabase-Project-Setup).
 
 ## Step-by-Step Guide for Adding Documents
 
